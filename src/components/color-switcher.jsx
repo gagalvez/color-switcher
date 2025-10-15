@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 function ColorSwitcher() {
-    const [color, setColor] = useState("gray")
+    const [color, setColor] = useState("gray");
 
     const colorArray = ["pink", "brown", "lightblue", "steelBlue", "teal"];
     
@@ -15,8 +15,10 @@ function ColorSwitcher() {
     const yellow = () => {setColor("yellow")};
     const reset = () => {setColor("gray");}
 
+
     return (
       <div style={{ backgroundColor: color }}>
+        <h1>{color}</h1>
         <button onClick={red}>Red</button>
         <button onClick={green}>Green</button>
         <button onClick={yellow}>Yellow</button>
